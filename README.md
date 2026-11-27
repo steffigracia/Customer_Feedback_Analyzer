@@ -48,7 +48,7 @@ Both datasets contain customer review information and sentiment labels.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/steffigracia/Customer_Feedback_Analyzer
 ```
 
 ### 2. Navigate to the Project Folder
