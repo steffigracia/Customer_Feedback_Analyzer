@@ -69,7 +69,7 @@ The Streamlit application loads these saved files to make predictions. It does n
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/steffigracia/Customer_Feedback_Analyzer
 ```
 
 ### 2. Navigate to the Project Folder
